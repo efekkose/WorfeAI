@@ -1,0 +1,21 @@
+name: "✨ Özellik talebi / Feature request"
+description: "WORFE için bir fikrin mi var? / Have an idea for WORFE?"
+title: "[Özellik] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hangi sorunu çözüyor? / What problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Önerin / Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatifler / Alternatives considered

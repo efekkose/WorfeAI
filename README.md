@@ -49,17 +49,33 @@ Windows asistanıdır. Python veya ayrı bir kurulum gerektirmez; `WORFE.exe` do
 
 ### SHA-256 doğrulama ve SmartScreen
 
-WORFE henüz ücretli bir kod imzalama sertifikasıyla imzalanmamıştır; bu yüzden ilk açılışta
-**Windows SmartScreen** "Windows bilgisayarınızı korudu" uyarısı gösterebilir. Bu, dosyanın zararlı olduğu
-anlamına gelmez; imzasız ve yeni yayınlanmış dosyalar için standart bir davranıştır. Dosyanın size
-ulaşırken değişmediğini şöyle doğrulayabilirsiniz:
+**Dürüst not:** WORFE şu anda dijital olarak **imzalı değildir**. Kod imzalama sertifikaları yıllık ücretlidir ve
+bağımsız bir geliştirici olarak bu sertifikayı almadım. Bu yüzden ilk açılışta Windows şunları gösterebilir:
 
-```powershell
-Get-FileHash .\WORFE.exe -Algorithm SHA256
-```
+- **"Windows bilgisayarınızı korudu"** (Microsoft Defender SmartScreen) uyarısı,
+- **Yayımcı: Bilinmeyen yayıncı** satırı.
 
-Çıktıdaki özeti, aynı sürümün Releases sayfasındaki **`WORFE_v2.3_SHA256.json`** dosyası (ve sürüm notları) ile karşılaştırın.
-Eşleşiyorsa dosya birebir resmî sürümdür. Ardından uyarıda **Daha fazla bilgi → Yine de çalıştır** deyin. Uygulamanın otomatik güncelleyicisi de her güncellemeyi çalıştırmadan önce bu özetle doğrular.
+Bunun anlamı yalnızca şudur: dosya bir sertifikayla imzalanmamış ve Microsoft'un itibar sisteminde henüz yeterince
+yaygın değil. Uyarı, dosyanın zararlı olduğunu kanıtlamaz; ama dosyanın güvenli olduğunu da kanıtlamaz.
+Uygulamanın kaynak kodu herkese açık değildir, bu yüzden güven; geliştiriciye ve bu sayfadaki resmî sürümlere dayanır.
+Yine de şüphe duyuyorsanız dosyayı çalıştırmayın.
+
+**Önerilen adımlar**
+
+1. Dosyayı yalnızca bu deponun [Releases](https://github.com/efekkose/WorfeAI/releases/latest) sayfasından indirin.
+2. Dosyanın değişmediğini doğrulayın:
+
+   ```powershell
+   Get-FileHash .\WORFE.exe -Algorithm SHA256
+   ```
+
+   Çıktıyı, aynı sürümün Releases sayfasındaki **`WORFE_v<sürüm>_SHA256.json`** dosyasıyla karşılaştırın.
+   Eşleşiyorsa dosya, yayınlanan resmî dosyayla birebir aynıdır. (Bu, indirme sırasında bozulma veya değiştirilme
+   olmadığını gösterir; dosyanın içeriğinin zararsız olduğunu tek başına garanti etmez.)
+3. İsterseniz dosyayı [VirusTotal](https://www.virustotal.com) gibi bir hizmetle kendiniz de taratabilirsiniz.
+4. Uyarıda **Daha fazla bilgi → Yine de çalıştır** seçeneğini kullanın.
+
+Uygulamanın otomatik güncelleyicisi de her güncellemeyi çalıştırmadan önce bu SHA-256 özetiyle doğrular.
 
 ### Sistem gereksinimleri / System requirements
 
@@ -89,13 +105,26 @@ WORFE is a Turkish-first real-time voice assistant for Windows, powered by Googl
 
 1. Download **`WORFE.exe`** from [**Releases**](https://github.com/efekkose/WorfeAI/releases/latest).
 2. Optionally verify its SHA-256: `Get-FileHash .\WORFE.exe -Algorithm SHA256` and compare with
-   `WORFE_v2.3_SHA256.json` from the same release.
+   `WORFE_v<version>_SHA256.json` from the same release.
 3. Double-click `WORFE.exe` (first launch can take 10–15 s).
 4. Get a free **Gemini API key** at <https://aistudio.google.com/apikey> and paste it into WORFE.
 5. Speak or type. Data lives in `%LOCALAPPDATA%\WORFE` (drop an empty `WORFE_PORTABLE` file next to the exe for portable mode).
 
-> **SmartScreen:** the executable is not yet code-signed with a paid certificate, so Windows may warn on first
-> launch. Verify the SHA-256 against the published manifest, then choose **More info → Run anyway**.
+#### SmartScreen and "Unknown publisher" — please read
+
+**Honest note:** WORFE is currently **not code-signed**. Code-signing certificates cost money every year, and as an
+independent developer I have not bought one. On first launch Windows may therefore show a
+**"Windows protected your PC"** (SmartScreen) warning and **Publisher: Unknown publisher**.
+
+This only means the file is unsigned and not yet widely downloaded in Microsoft's reputation system. It does not prove
+the file is malicious, but it does not prove it is safe either. The source code is not public, so trust rests on the
+developer and the official releases on this page. If you are not comfortable, do not run it.
+
+1. Download only from this repository's [Releases](https://github.com/efekkose/WorfeAI/releases/latest).
+2. Compare `Get-FileHash .\WORFE.exe -Algorithm SHA256` with the published `WORFE_v<version>_SHA256.json`.
+   A match proves the file is identical to the official release (integrity), not that its contents are harmless.
+3. Optionally scan it yourself with a service such as [VirusTotal](https://www.virustotal.com).
+4. Then choose **More info → Run anyway**.
 
 ---
 

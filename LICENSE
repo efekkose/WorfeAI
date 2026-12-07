@@ -1,55 +1,25 @@
-WORFE — Proprietary License / Özel Lisans
+WORFE — License / Lisans
 
-Copyright (c) 2026 Efe Köse. All Rights Reserved. / Tüm hakları saklıdır.
+Copyright (c) 2026 Efe Köse. All rights reserved. / Tüm hakları saklıdır.
 
-This repository hosts only compiled release information and documentation for
-WORFE. The WORFE software, including its source code, design, assets and
-documentation, is proprietary and CLOSED SOURCE. It is NOT open source.
+1. You may download and run the official, unmodified WORFE.exe published in this
+   repository's Releases for personal or internal business use.
+2. Without prior written permission you may not copy, modify, reverse engineer,
+   redistribute, sell, rent or sublicense WORFE, or use its name or branding for other
+   products. No source code is provided and no right to it is granted.
+3. Third-party components bundled with WORFE remain under their own licenses.
+4. WORFE is provided "as is", without warranty of any kind. The copyright holder is not
+   liable for any damages arising from its use.
+5. This license terminates automatically if you breach it.
 
-1. Grant. The copyright holder grants you a personal, non-exclusive,
-   non-transferable, revocable license to download and run the official
-   unmodified WORFE.exe binary published in this repository's Releases, for
-   your own personal or internal business use.
+---
 
-2. Restrictions. Without prior written permission of the copyright holder you
-   may NOT: (a) copy, modify, translate or create derivative works of WORFE;
-   (b) reverse engineer, decompile or disassemble WORFE, or attempt to extract
-   its source code, except to the extent applicable law expressly permits it
-   despite this restriction; (c) redistribute, sublicense, sell, rent, lease or
-   publicly host WORFE or any part of it; (d) remove or alter any copyright or
-   proprietary notice; (e) use the WORFE name, logo or branding for other
-   products or services.
-
-3. No source code. No source code is provided, and no right to it is granted.
-
-4. Third-party components. WORFE bundles third-party open-source components
-   that remain under their own licenses; this license does not alter those.
-
-5. Disclaimer. WORFE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-   EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
-   PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
-   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF
-   WORFE.
-
-6. Termination. This license terminates automatically if you breach it.
-
-------------------------------------------------------------------------
-
-Telif Hakkı (c) 2026 Efe Köse. Tüm hakları saklıdır.
-
-Bu depo yalnızca WORFE'nin derlenmiş sürüm bilgilerini ve belgelerini barındırır.
-WORFE yazılımı (kaynak kodu, tasarımı, varlıkları ve belgeleri) mülkiyete tabi,
-KAPALI KAYNAKLIDIR; açık kaynak DEĞİLDİR.
-
-1. Kullanım hakkı: Releases bölümündeki resmi, değiştirilmemiş WORFE.exe dosyasını
-   yalnızca kişisel veya kurum içi kullanım için indirip çalıştırabilirsiniz.
-2. Yasaklar: Telif sahibinin yazılı izni olmadan kopyalayamaz, değiştiremez, tersine
-   mühendislik yapamaz, yeniden dağıtamaz, satamaz, kiralayamaz, kaynak kodunu elde
-   etmeye çalışamaz ve WORFE adını/logosunu başka ürünlerde kullanamazsınız.
-3. Kaynak kodu sağlanmaz ve bu konuda hiçbir hak verilmez.
-4. Üçüncü taraf bileşenler kendi lisansları altındadır.
-5. Yazılım "OLDUĞU GİBİ" sunulur; hiçbir garanti verilmez. Kullanımdan doğan
-   zararlardan telif sahibi sorumlu tutulamaz.
-6. Bu lisansın ihlali halinde kullanım hakkı kendiliğinden sona erer.
-
-İletişim / Contact: https://github.com/efekkose
+1. Bu depodaki Releases bölümünde yayınlanan resmi, değiştirilmemiş WORFE.exe dosyasını
+   kişisel veya kurum içi kullanım için indirip çalıştırabilirsiniz.
+2. Yazılı izin olmadan WORFE'yi kopyalayamaz, değiştiremez, tersine mühendislik yapamaz,
+   yeniden dağıtamaz, satamaz, kiralayamaz veya adını/logosunu başka ürünlerde kullanamazsınız.
+   Kaynak kodu sağlanmaz ve bu konuda hak verilmez.
+3. WORFE ile gelen üçüncü taraf bileşenler kendi lisansları altındadır.
+4. Yazılım "olduğu gibi" sunulur; hiçbir garanti verilmez. Kullanımdan doğan zararlardan
+   telif sahibi sorumlu tutulamaz.
+5. Bu lisansın ihlali halinde kullanım hakkı kendiliğinden sona erer.

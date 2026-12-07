@@ -6,23 +6,19 @@
 
 [![Sürüm](https://img.shields.io/github/v/release/efekkose/WorfeAI?label=s%C3%BCr%C3%BCm&color=2ea44f)](https://github.com/efekkose/WorfeAI/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4)](#sistem-gereksinimleri--system-requirements)
-[![Lisans](https://img.shields.io/badge/lisans-Proprietary%20%C2%B7%20Closed%20Source-red)](LICENSE)
+[![Lisans](https://img.shields.io/badge/lisans-T%C3%BCm%20haklar%C4%B1%20sakl%C4%B1d%C4%B1r-lightgrey)](LICENSE)
 
 [**⬇ WORFE.exe'yi indir / Download**](https://github.com/efekkose/WorfeAI/releases/latest) ·
 [Türkçe](#-türkçe) · [English](#-english)
 
 </div>
 
-> ⚠️ **Kapalı kaynaklı yazılım / Closed-source software.** Bu depo yalnızca belgeleri ve
-> derlenmiş sürümleri (Releases) barındırır; kaynak kodu içermez ve açık kaynak değildir.
-> This repository contains only documentation and compiled releases — no source code, and WORFE is not open source.
-
 ---
 
 ## 🇹🇷 Türkçe
 
 WORFE, Google **Gemini Live** ile konuşan, bilgisayarınızı sesle yöneten Türkçe odaklı bir
-Windows asistanıdır. **Tek bir `WORFE.exe` dosyasıdır** — Python, kurulum sihirbazı veya ek klasör gerekmez.
+Windows asistanıdır. Python veya ayrı bir kurulum gerektirmez; `WORFE.exe` dosyasını indirip çalıştırmanız yeterlidir.
 
 ### Özellikler
 
@@ -44,8 +40,8 @@ Windows asistanıdır. **Tek bir `WORFE.exe` dosyasıdır** — Python, kurulum 
 ### Kurulum ve kullanım
 
 1. [**Releases**](https://github.com/efekkose/WorfeAI/releases/latest) sayfasından **`WORFE.exe`** dosyasını indirin.
-2. (Önerilir) İndirdiğiniz dosyanın SHA-256 özetini doğrulayın — [aşağıya bakın](#sha-256-doğrulama--smartscreen).
-3. `WORFE.exe`'ye çift tıklayın. İlk açılış 10–15 saniye sürebilir (tek dosya kendini hazırlar).
+2. (Önerilir) İndirdiğiniz dosyanın SHA-256 özetini doğrulayın — [aşağıya bakın](#sha-256-doğrulama-ve-smartscreen).
+3. `WORFE.exe`'ye çift tıklayın. İlk açılış 10–15 saniye sürebilir .
 4. Ücretsiz bir **Gemini API anahtarı** alın: <https://aistudio.google.com/apikey> → anahtarı WORFE'deki kutuya yapıştırın.
 5. Konuşmaya başlayın, ya da yazı kutusunu kullanın. Kısayollar: `F4` mikrofonu sustur · `F5` duraklat · `F6` kamera · `F11` tam ekran.
 
@@ -78,8 +74,7 @@ Eşleşiyorsa dosya birebir resmî sürümdür. Ardından uyarıda **Daha fazla 
 
 ## 🇬🇧 English
 
-WORFE is a Turkish-first real-time voice assistant for Windows, powered by Google **Gemini Live**. It ships as
-**one self-contained `WORFE.exe`** — no Python, installer, or extra folders needed.
+WORFE is a Turkish-first real-time voice assistant for Windows, powered by Google **Gemini Live**. It needs no Python or separate installer — download `WORFE.exe` and run it.
 
 ### Highlights
 
@@ -95,7 +90,7 @@ WORFE is a Turkish-first real-time voice assistant for Windows, powered by Googl
 1. Download **`WORFE.exe`** from [**Releases**](https://github.com/efekkose/WorfeAI/releases/latest).
 2. Optionally verify its SHA-256: `Get-FileHash .\WORFE.exe -Algorithm SHA256` and compare with
    `WORFE_v2.3_SHA256.json` from the same release.
-3. Double-click `WORFE.exe` (first launch can take 10–15 s while the single file prepares itself).
+3. Double-click `WORFE.exe` (first launch can take 10–15 s).
 4. Get a free **Gemini API key** at <https://aistudio.google.com/apikey> and paste it into WORFE.
 5. Speak or type. Data lives in `%LOCALAPPDATA%\WORFE` (drop an empty `WORFE_PORTABLE` file next to the exe for portable mode).
 

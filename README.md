@@ -130,7 +130,7 @@ developer and the official releases on this page. If you are not comfortable, do
 
 ## Destek / Support
 
-- 🐞 Hata ve özellik talepleri için [Issues](https://github.com/efekkose/WorfeAI/issues/new/choose) şablonlarını kullanın. *Use the issue templates for bugs and feature requests.*
+- 🐞 Hata bildirimi ve önerileriniz için [Issues](https://github.com/efekkose/WorfeAI/issues) bölümünü kullanabilirsiniz. *Report bugs or suggest features in [Issues](https://github.com/efekkose/WorfeAI/issues).*
 - Lütfen API anahtarı, parola veya kişisel veri paylaşmayın. *Never post API keys, passwords or private data.*
 
 ## Geliştirici / Developer
